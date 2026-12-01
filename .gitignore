@@ -1,0 +1,19 @@
+# Rust
+/target/
+
+# Editor / OS
+*.swp
+*.swo
+Session.vim
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs / temp
+*.log
+tmp/
+
+# Data
+/inputs/
